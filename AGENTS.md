@@ -31,3 +31,11 @@ The repository dogfoods its own evidence contract: validation can emit a canonic
 ## Convergence
 
 Apply the repository-convergence discipline one material seam at a time: establish exact-head evidence, select the strongest reproducible finding, make the narrowest coherent repair, validate progressively, re-observe once, and report whether the material workset decreased. Do not treat cosmetic or heuristic findings as blockers without repository policy or independent evidence.
+
+## Shared conventions
+
+`conventions.json` selects this repository's modules from
+[`coding-agent-conventions`](https://github.com/moritzbrantner/coding-agent-conventions).
+No copy is kept here: read the current rules that cover your change at the source,
+or list them with `coding-tooling conventions resolve`. This file wins where they
+conflict.
